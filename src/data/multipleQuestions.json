@@ -1,0 +1,238 @@
+{
+  "html": [
+    {
+      "question_name": "HTML nedir? çoktan seçmeli",
+      "anwers": ["Bir programlama dili", "Bir işaretleme dili", "Veritabanı yönetim sistemi", "Web sunucusu"],
+      "correct_answer": "Bir işaretleme dili",
+      "wrong_answer": "HTML, bir programlama dili değil, web sayfalarının yapısını tanımlayan işaretleme dilidir."
+    },
+    {
+      "question_name": "HTML etiketleri hangi karakterle başlar?",
+      "anwers": ["<", "[", "{", "("],
+      "correct_answer": "<",
+      "wrong_answer": "HTML etiketleri her zaman açılış köşeli parantez ile başlar."
+    },
+    {
+      "question_name": "HTML5'in yeni etiketlerinden biri nedir?",
+      "anwers": ["<section>", "<frame>", "<font>", "<blink>"],
+      "correct_answer": "<section>",
+      "wrong_answer": "<frame>, <font> ve <blink> HTML5'te kullanılmaz; <section> ise HTML5'te eklenen bir etikettir."
+    },
+    {
+      "question_name": "HTML sayfası hangi etiketle başlar?",
+      "anwers": ["<html>", "<head>", "<body>", "<title>"],
+      "correct_answer": "<html>",
+      "wrong_answer": "HTML sayfası her zaman <html> etiketiyle başlar."
+    },
+    {
+      "question_name": "<title> etiketi nerede bulunur?",
+      "anwers": ["<head> içinde", "<body> içinde", "<footer> içinde", "<header> içinde"],
+      "correct_answer": "<head> içinde",
+      "wrong_answer": "<title> etiketi, sayfa başlığını belirtmek için <head> içinde bulunur."
+    },
+    {
+      "question_name": "<img> etiketinde hangi özellik zorunludur?",
+      "anwers": ["src", "alt", "href", "width"],
+      "correct_answer": "src",
+      "wrong_answer": "Bir görselin kaynağını belirtmek için <img> etiketinde src özelliği zorunludur."
+    },
+    {
+      "question_name": "HTML'de bir bağlantı etiketi hangisidir?",
+      "anwers": ["<a>", "<link>", "<href>", "<button>"],
+      "correct_answer": "<a>",
+      "wrong_answer": "<a> etiketi, bağlantı oluşturmak için kullanılır."
+    },
+    {
+      "question_name": "<ul> etiketi neyi temsil eder?",
+      "anwers": ["Sırasız liste", "Sıralı liste", "Tablo", "Form"],
+      "correct_answer": "Sırasız liste",
+      "wrong_answer": "<ul> etiketi, sırasız listeyi tanımlar. Sıralı liste için <ol> etiketi kullanılır."
+    },
+    {
+      "question_name": "Bir HTML sayfasında stil eklemek için hangi etiket kullanılır?",
+      "anwers": ["<style>", "<script>", "<css>", "<link>"],
+      "correct_answer": "<style>",
+      "wrong_answer": "<style> etiketi, sayfa içindeki stil tanımlamaları için kullanılır."
+    },
+    {
+      "question_name": "<br> etiketi ne amaçla kullanılır?",
+      "anwers": ["Satır sonu", "Sayfa sonu", "Yazı rengi değiştirme", "Paragraf başlatma"],
+      "correct_answer": "Satır sonu",
+      "wrong_answer": "<br> etiketi satır sonu eklemek için kullanılır, yeni paragraf başlatmaz."
+    }
+  ],
+  "css": [
+    {
+      "question_name": "CSS nedir?",
+      "anwers": ["Bir programlama dili", "Bir işaretleme dili", "Bir stil dilidir", "Veritabanı yönetim dili"],
+      "correct_answer": "Bir stil dilidir",
+      "wrong_answer": "CSS, web sayfalarının stilini tanımlayan bir dildir, programlama dili değildir."
+    },
+    {
+      "question_name": "CSS'ye hangi etiketle stil eklenir?",
+      "anwers": ["<style>", "<css>", "<script>", "<link>"],
+      "correct_answer": "<style>",
+      "wrong_answer": "<style> etiketi, sayfada stil tanımlamak için kullanılır."
+    },
+    {
+      "question_name": "CSS ile metin rengini değiştirmek için hangi özellik kullanılır?",
+      "anwers": ["color", "font-color", "text-color", "background-color"],
+      "correct_answer": "color",
+      "wrong_answer": "Metin rengini değiştirmek için 'color' özelliği kullanılır, diğer seçenekler geçerli değildir."
+    },
+    {
+      "question_name": "CSS'de bir elementin genişliğini ayarlamak için hangi özellik kullanılır?",
+      "anwers": ["width", "height", "size", "max-width"],
+      "correct_answer": "width",
+      "wrong_answer": "Bir elementin genişliği 'width' özelliğiyle ayarlanır, diğer seçenekler farklı özelliklerdir."
+    },
+    {
+      "question_name": "CSS'de bir elementin font boyutunu ayarlamak için hangi özellik kullanılır?",
+      "anwers": ["font-size", "font-weight", "text-size", "font-style"],
+      "correct_answer": "font-size",
+      "wrong_answer": "'font-size' özelliği ile font boyutu ayarlanır, diğer seçenekler geçerli değildir."
+    },
+    {
+      "question_name": "CSS'de arka plan rengini değiştirmek için hangi özellik kullanılır?",
+      "anwers": ["background-color", "color", "bg-color", "background"],
+      "correct_answer": "background-color",
+      "wrong_answer": "Arka plan rengini değiştirmek için 'background-color' özelliği kullanılır."
+    },
+    {
+      "question_name": "CSS'de dışarıdan stil dosyası eklemek için hangi etiket kullanılır?",
+      "anwers": ["<style>", "<link>", "<css>", "<script>"],
+      "correct_answer": "<link>",
+      "wrong_answer": "'<link>' etiketi harici stil dosyalarını sayfaya bağlamak için kullanılır."
+    },
+    {
+      "question_name": "CSS'de bir elementin kenarlığını belirlemek için hangi özellik kullanılır?",
+      "anwers": ["border", "outline", "edge", "frame"],
+      "correct_answer": "border",
+      "wrong_answer": "Kenarlık eklemek için 'border' özelliği kullanılır."
+    },
+    {
+      "question_name": "CSS'de bir elementin konumunu belirlemek için hangi özellik kullanılır?",
+      "anwers": ["position", "top", "left", "margin"],
+      "correct_answer": "position",
+      "wrong_answer": "Elementin konumunu ayarlamak için 'position' özelliği kullanılır."
+    },
+    {
+      "question_name": "CSS ile yazı tipi değiştirmek için hangi özellik kullanılır?",
+      "anwers": ["font-family", "font-style", "font-weight", "text-font"],
+      "correct_answer": "font-family",
+      "wrong_answer": "Yazı tipi değiştirmek için 'font-family' kullanılır."
+    }
+  ],
+  "js": [
+    {
+      "question_name": "JavaScript nedir?",
+      "anwers": ["Bir programlama dili", "Bir işaretleme dili", "Bir stil dili", "Veritabanı dili"],
+      "correct_answer": "Bir programlama dili",
+      "wrong_answer": "JavaScript, dinamik web sayfaları için kullanılan bir programlama dilidir."
+    },
+    {
+      "question_name": "JavaScript'te bir değişken nasıl tanımlanır?",
+      "anwers": ["var", "let", "const", "hepsi"],
+      "correct_answer": "hepsi",
+      "wrong_answer": "JavaScript'te değişken tanımlamak için 'var', 'let' ve 'const' kullanılabilir."
+    },
+    {
+      "question_name": "JavaScript'te bir fonksiyon nasıl tanımlanır?",
+      "anwers": ["function myFunc()", "myFunc() =>", "const myFunc = function()", "hepsi"],
+      "correct_answer": "hepsi",
+      "wrong_answer": "JavaScript'te fonksiyon tanımlamak için birden fazla yöntem vardır."
+    },
+    {
+      "question_name": "JavaScript'te bir diziyi nasıl tanımlarız?",
+      "anwers": ["[]", "{}", "()", "<>"],
+      "correct_answer": "[]",
+      "wrong_answer": "JavaScript'te diziler köşeli parantezler içinde tanımlanır."
+    },
+    {
+      "question_name": "JavaScript'te hangi yöntem bir sayının tam kısmını alır?",
+      "anwers": ["Math.floor()", "Math.ceil()", "parseInt()", "round()"],
+      "correct_answer": "Math.floor()",
+      "wrong_answer": "Math.floor() metodu, bir sayının tam kısmını alır."
+    },
+    {
+      "question_name": "JavaScript'te bir döngü nasıl başlatılır?",
+      "anwers": ["for", "while", "do-while", "hepsi"],
+      "correct_answer": "hepsi",
+      "wrong_answer": "JavaScript'te döngüler için 'for', 'while' ve 'do-while' kullanabilirsiniz."
+    },
+    {
+      "question_name": "JavaScript'te bir nesne nasıl tanımlanır?",
+      "anwers": ["{}", "[]", "<>", "()"],
+      "correct_answer": "{}",
+      "wrong_answer": "JavaScript'te nesneler süslü parantezler '{}' içinde tanımlanır."
+    },
+    {
+      "question_name": "JavaScript'te bir olay nasıl tanımlanır?",
+      "anwers": ["addEventListener()", "onClick()", "eventHandler()", "attachEvent()"],
+      "correct_answer": "addEventListener()",
+      "wrong_answer": "addEventListener() metodu olayları dinlemek için kullanılır."
+    },
+    {
+      "question_name": "JavaScript'te asenkron işlem nasıl yapılır?",
+      "anwers": ["Promises", "Callbacks", "async/await", "hepsi"],
+      "correct_answer": "hepsi",
+      "wrong_answer": "Asenkron işlem yapmanın farklı yolları vardır: Promises, Callbacks ve async/await."
+    }
+  ],
+  "react": [
+    {
+      "question_name": "React nedir?",
+      "anwers": ["Bir JavaScript kütüphanesidir", "Bir JavaScript framework'üdür", "Bir stil kütüphanesidir", "Bir programlama dilidir"],
+      "correct_answer": "Bir JavaScript kütüphanesidir",
+      "wrong_answer": "React, kullanıcı arayüzleri oluşturmak için kullanılan bir JavaScript kütüphanesidir."
+    },
+    {
+      "question_name": "React'te bir component nasıl oluşturulur?",
+      "anwers": ["function MyComponent(){}", "const MyComponent = () => {}", "class MyComponent extends React.Component {}", "hepsi"],
+      "correct_answer": "hepsi",
+      "wrong_answer": "React'te componentler fonksiyonel, ok fonksiyonu ve sınıf tabanlı olmak üzere üç farklı şekilde oluşturulabilir."
+    },
+    {
+      "question_name": "React'te props nedir?",
+      "anwers": ["Component'a veri göndermek için kullanılan parametrelerdir", "Component'in state'idir", "Bir event türüdür", "Bir component'in alt componentidir"],
+      "correct_answer": "Component'a veri göndermek için kullanılan parametrelerdir",
+      "wrong_answer": "Props, bir component'e dışarıdan veri göndermek için kullanılan parametrelerdir."
+    },
+    {
+      "question_name": "React'te state nedir?",
+      "anwers": ["Component'in dinamik verisi", "Component'in görsel stili", "Component'e dışarıdan gelen veri", "Bir event türüdür"],
+      "correct_answer": "Component'in dinamik verisi",
+      "wrong_answer": "State, bir component'in zaman içinde değişebilen verisidir."
+    },
+    {
+      "question_name": "React'te JSX nedir?",
+      "anwers": ["JavaScript'e benzer bir işaretleme dilidir", "Bir CSS framework'üdür", "Bir JavaScript fonksiyonudur", "Bir web sunucusudur"],
+      "correct_answer": "JavaScript'e benzer bir işaretleme dilidir",
+      "wrong_answer": "JSX, HTML benzeri yapıları JavaScript içinde yazmayı sağlayan bir sözdizimidir."
+    },
+    {
+      "question_name": "React'te useState nasıl kullanılır?",
+      "anwers": ["const [state, setState] = useState(initialValue);", "useState(initialValue);", "state = useState(initialValue);", "const state = useState(initialValue);"],
+      "correct_answer": "const [state, setState] = useState(initialValue);",
+      "wrong_answer": "useState hook'u, bir component'in state'ini yönetmek için doğru şekilde yukarıdaki gibi kullanılır."
+    },
+    {
+      "question_name": "React'te useEffect hook'u ne için kullanılır?",
+      "anwers": ["Yan etkileri yönetmek için", "State değiştirmek için", "Component render'ını tetiklemek için", "Event handling için"],
+      "correct_answer": "Yan etkileri yönetmek için",
+      "wrong_answer": "useEffect, React component'lerinde yan etkileri yönetmek için kullanılır."
+    },
+    {
+      "question_name": "React'te bir component'ten diğerine veri göndermek için ne kullanılır?",
+      "anwers": ["Props", "State", "Hooks", "Context API"],
+      "correct_answer": "Props",
+      "wrong_answer": "Props, bir component'ten diğerine veri göndermek için kullanılan mekanizmadır."
+    },
+    {
+      "question_name": "React'te component'ler nasıl birleştirilir?",
+      "anwers": ["Import ve Export ile", "useState ile", "JSX ile", "Props ile"],
+      "correct_answer": "Import ve Export ile",
+      "wrong_answer": "React'te component'ler, import ve export anahtar kelimeleri ile birleştirilir."
+    }
+  ]
+}
